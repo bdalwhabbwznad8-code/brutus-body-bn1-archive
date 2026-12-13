@@ -1,0 +1,18 @@
+flowchart LR
+    B0[BN0<br/>Network inventory<br/>no code changes] --> B1[BN1<br/>Gateway + policy<br/>WebContentFetcher only]
+    B1 --> V[Verification<br/>checksum / manifest / tests]
+    V --> F[BN1 narrow fix<br/>audit failure events]
+    F --> A{External acceptance}
+    A -->|accepted| B2[BN2 later<br/>connector integrations]
+    A -->|not accepted| R[Review / preserve / revise]
+    R --> F
+
+    M[Hermes / Brutus Mind] -. always separate .-> S[No integration in body phases]
+    D[Docker secure] -. remains .-> N[network_mode none]
+
+    classDef phase fill:#e8f1ff,stroke:#2563eb,color:#111;
+    classDef gate fill:#fff1c7,stroke:#b7791f,color:#321;
+    classDef excluded fill:#fbe4e6,stroke:#b8324b,color:#321;
+    class B0,B1,V,F,B2,R phase;
+    class A gate;
+    class M,S,D,N excluded;

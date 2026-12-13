@@ -1,0 +1,31 @@
+flowchart LR
+    U[Task / Tool call] --> E[ExecutionGateway<br/>tool mediation]
+    E --> W[WebContentFetcher]
+    W --> G[Network Egress Gateway]
+    G --> C[Canonical destination]
+    C --> P{Network Policy}
+    P -->|DENY| D[Safe audit event<br/>no socket]
+    P -->|ALLOW| R[Injected resolver]
+    R --> A{All resolved addresses public?}
+    A -->|No| D
+    A -->|Yes| Q[Pre-connect audit]
+    Q --> T[Pinned-address HTTP transport]
+    T --> H{Redirect?}
+    H -->|Yes| C
+    H -->|No| B[Byte + timeout + content-type budget]
+    B --> O[Outcome audit]
+    O --> X[Text content returned]
+
+    E -. tool mediation is not network governance .-> N[Other network paths]
+    N -. deferred .-> BR[BrowserUse / Crawl4AI]
+    N -. deferred .-> MC[MCP SSE / stdio]
+    N -. deferred .-> DA[Daytona egress]
+    N -. deferred .-> LL[LLM transport]
+    N -. unchanged .-> DO[Docker secure: network_mode none]
+
+    classDef safe fill:#d9f7e8,stroke:#138a54,color:#123;
+    classDef gate fill:#fff1c7,stroke:#b7791f,color:#321;
+    classDef deferred fill:#fbe4e6,stroke:#b8324b,color:#321;
+    class P,A gate;
+    class D,Q,O safe;
+    class BR,MC,DA,LL deferred;
