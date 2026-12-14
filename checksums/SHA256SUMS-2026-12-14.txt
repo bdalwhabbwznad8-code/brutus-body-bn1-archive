@@ -1,10 +1,12 @@
 # Brutus Body BN1 — SHA-256 file manifest
-# Scope: every Git-tracked file plus the four public Release Assets.
-# Generated from the working tree before the commit that adds this manifest.
+# Scope: every Git-tracked file except this manifest and its detached checksum.
+# The manifest itself is covered by SHA256SUMS-2026-12-14.txt.sha256.
+# The four public Release Assets are included under [release-assets].
 # Format: SHA-256  logical path
 
 [git-tracked-files]
 02a7e484e9dc4ed5e7c2aa4a88eba10efcc7d4aae788876fde58ea6ed98216a2  repo/README.md
+313dd739cd71e95e8f717f2d46821e56a052c0c207ea7168271bd44ba68867a1  repo/checksums/README.md
 f03a57e513fa7236e62dabfb7e0c8fa7b3150099baf5c242d8b97389a67db34b  repo/current-delivery/BN1_VERIFICATION_REPORT.md
 085dc0a8d0adface85895e38928c362ce7792719c52dab806da2b1bbca3b9fc7  repo/current-delivery/openmanus-phase-bn1-egress-network-gateway-r1.zip.sha256
 dc00bb9a94ce05193ade1dbee55d03a8bf3c45c7b187ee3d55114236b368c8c1  repo/docs/ARCHITECTURE.md
