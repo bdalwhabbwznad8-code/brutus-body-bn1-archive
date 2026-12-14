@@ -1,6 +1,6 @@
 # Brutus Body BN1 — SHA-256 file manifest
-# Scope: every Git-tracked file except this manifest and its detached checksum.
-# The manifest itself is covered by SHA256SUMS-2026-12-14.txt.sha256.
+# Scope: every Git-tracked file except this manifest, its detached checksum, and its detached signature.
+# The manifest is covered by SHA256SUMS-2026-12-14.txt.sha256 and .asc.
 # The four public Release Assets are included under [release-assets].
 # Format: SHA-256  logical path
 
