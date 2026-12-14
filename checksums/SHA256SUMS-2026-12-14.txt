@@ -1,0 +1,30 @@
+# Brutus Body BN1 — SHA-256 file manifest
+# Scope: every Git-tracked file plus the four public Release Assets.
+# Generated from the working tree before the commit that adds this manifest.
+# Format: SHA-256  logical path
+
+[git-tracked-files]
+02a7e484e9dc4ed5e7c2aa4a88eba10efcc7d4aae788876fde58ea6ed98216a2  repo/README.md
+f03a57e513fa7236e62dabfb7e0c8fa7b3150099baf5c242d8b97389a67db34b  repo/current-delivery/BN1_VERIFICATION_REPORT.md
+085dc0a8d0adface85895e38928c362ce7792719c52dab806da2b1bbca3b9fc7  repo/current-delivery/openmanus-phase-bn1-egress-network-gateway-r1.zip.sha256
+dc00bb9a94ce05193ade1dbee55d03a8bf3c45c7b187ee3d55114236b368c8c1  repo/docs/ARCHITECTURE.md
+24091939907399b99b2623b5ed002ceadda4fed2f01fa2bf99c85ebea93b4fa2  repo/docs/ROADMAP.md
+e118f3eabc74d0c70a8d8ab298819eb12dd33264d86f5b58052b101e44b6690d  repo/docs/SECURITY-AND-RISKS.md
+a18c1a4319dcd7783c7c16d4a10e43647c1cf368c2e3fb887dbccc8dc17b1ed6  repo/docs/VERIFICATION-STATUS.md
+1bfd591dc8706928eddd5f2ef4d4a59a30077451e39fdcec18a4165e084a78c4  repo/docs/assets/bn1-network-architecture.mmd
+32174ca881ff4eea2b9a61a43f52799f1bd6cc25d703f125157863c0e7e82e6f  repo/docs/assets/bn1-network-architecture.png
+b35a2b724f67e92418aeda6f2b47555f06a4615fd5f443d9cf1d7ff4908b412f  repo/docs/assets/bn1-roadmap.mmd
+7cfe438e1e50fe3d474559b76786ace39cca868daa71401733a58f7e886f44d0  repo/docs/assets/bn1-roadmap.png
+6db34069cff1a3e9c4c5dff450ce1d052cb99d3a879df93e04a6a2221f3400d1  repo/reference/bn0-network-inventory-r1.md
+727c749b20c458749cf9ea6bed2d12f04812ca98406b3ffea8e5984adea7d8d8  repo/reference/phase-bn1-egress-network-gateway-draft-prompt.md
+c3bc6dd1168aab752ba7785d4277400e349195182e84b92092f16f56c9f71b0d  repo/review-and-prompts/BN1-agent-handoff-message-r1.md
+8f86914c82e2ecfc53c5b1304314f5af12ae3f39d920c3eecabce1234e0d8208  repo/review-and-prompts/BN1-audit-gap-final-fix-prompt.md
+ef289c15d4b05a3069703af836663680c2f0a7e36e14149fd8dd4764a37e58d0  repo/review-and-prompts/BN1-independent-review-r1.md
+e079506b90e2eccf5d1694a7741f906492f4fb3dd55320aeabfe2b98fde1297f  repo/review-and-prompts/UPIRF-BN1-improvement-report-r1.md
+011dd3675ab78a9ec0d32a4718546811fa8025382d6bb1dfe2c3e5535e11c61f  repo/review-and-prompts/phase-bn1-egress-network-gateway-upirf-final-prompt.md
+
+[release-assets]
+dce332ee2b6e83db413326194a08983fcbaf5d971771f934388729e2d59748bb  release/BN1-storage-2026-12-13.zip
+dc5240195cc0e570b993b2ee679f017c6f1a0bd0a5c0ce07689a77f850c7719e  release/BN1-storage-2026-12-13.zip.sha256
+e18c4aaede485bd30b94b2616e573c5df83c4c1c860052bf33137566da3f70f4  release/openmanus-phase-bn1-egress-network-gateway-r1.zip
+085dc0a8d0adface85895e38928c362ce7792719c52dab806da2b1bbca3b9fc7  release/openmanus-phase-bn1-egress-network-gateway-r1.zip.sha256
